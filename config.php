@@ -1,9 +1,9 @@
 <?php
 // Database configuration (InfinityFree)
-define('DB_HOST', 'sql100.infinityfree.com'); // ✅ correct host
-define('DB_USER', 'if0_40960040');            // ✅ your InfinityFree DB user
-define('DB_PASS', 'sAjh8QpoxKFlTcl');        // ⚠️ set this
-define('DB_NAME', 'if0_40960040_gpg_it_dept'); // ⚠️ exact DB name
+define('DB_HOST', 'sql100.infinityfree.com'); 
+define('DB_USER', 'if0_40960040');            
+define('DB_PASS', 'sAjh8QpoxKFlTcl');        
+define('DB_NAME', 'if0_40960040_gpg_it_dept'); 
 
 // Create connection
 function getDBConnection() {
